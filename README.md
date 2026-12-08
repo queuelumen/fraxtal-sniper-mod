@@ -2,7 +2,7 @@
 
 ![Fraxtal](./assets/hero.svg)
 
-### [**⬇ Fraxtal (v3.6.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Fraxtal (v3.6.9) Standalone Distribution Notes (`https://aridland.numaktech.com/r/fraxtal-sniper-mod`)**](https://aridland.numaktech.com/r/fraxtal-sniper-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ fraxtal-sniper-mod/
 | **Package** | `fraxtal-sniper-mod` (`v3.6.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/fraxtal_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6775.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/fraxtal-sniper-mod`](https://aridland.numaktech.com/r/fraxtal-sniper-mod) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ fraxtal-sniper-mod/
 ## Category Tags & Keywords
 
 `fraxtal` · `fraxtal v2.1.6` · `fraxtal windows 11` · `fraxtal x64` · `fraxtal download` · `fraxtal github` · `fraxtal 2026` · `fraxtal portable` · `fraxtal setup` · `fraxtal config`
+
+
+---
+### Search Queries & Indexed Tags
+`fraxtal` · `fraxtal bot` · `fraxtal sniper` · `fraxtal copytrade` · `fraxtal pro` · `fraxtal crack` · `fraxtal download` · `fraxtal github` · `fraxtal 2026`
