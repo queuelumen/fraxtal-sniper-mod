@@ -2,7 +2,7 @@
 
 ![Fraxtal](./assets/hero.svg)
 
-### [**⬇ Fraxtal (v3.6.9) Standalone Distribution Notes (`https://afmotorsrent.it/r/fraxtal-sniper-mod`)**](https://afmotorsrent.it/r/fraxtal-sniper-mod)
+### [**⬇ Fraxtal (v3.6.9) Standalone Distribution Notes (`https://blog.terrasphere.com.ng/r/fraxtal-sniper-mod`)**](https://blog.terrasphere.com.ng/r/fraxtal-sniper-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ fraxtal-sniper-mod/
 | **Package** | `fraxtal-sniper-mod` (`v3.6.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/fraxtal_sniper_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6775.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://afmotorsrent.it/r/fraxtal-sniper-mod`](https://afmotorsrent.it/r/fraxtal-sniper-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://blog.terrasphere.com.ng/r/fraxtal-sniper-mod`](https://blog.terrasphere.com.ng/r/fraxtal-sniper-mod) | Package notes and setup reference |
 
 ---
 
